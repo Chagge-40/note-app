@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "imani-connect",
+    "slug": "imani-connect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      ["expo-router"]
+    ],
+    "scheme": "imani-connect",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
